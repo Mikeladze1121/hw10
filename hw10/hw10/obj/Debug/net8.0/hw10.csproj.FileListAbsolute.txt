@@ -1,0 +1,14 @@
+C:\Users\KUPATA\Desktop\It Step\hw10\hw10\hw10\bin\Debug\net8.0\hw10.exe
+C:\Users\KUPATA\Desktop\It Step\hw10\hw10\hw10\bin\Debug\net8.0\hw10.deps.json
+C:\Users\KUPATA\Desktop\It Step\hw10\hw10\hw10\bin\Debug\net8.0\hw10.runtimeconfig.json
+C:\Users\KUPATA\Desktop\It Step\hw10\hw10\hw10\bin\Debug\net8.0\hw10.dll
+C:\Users\KUPATA\Desktop\It Step\hw10\hw10\hw10\bin\Debug\net8.0\hw10.pdb
+C:\Users\KUPATA\Desktop\It Step\hw10\hw10\hw10\obj\Debug\net8.0\hw10.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\KUPATA\Desktop\It Step\hw10\hw10\hw10\obj\Debug\net8.0\hw10.AssemblyInfoInputs.cache
+C:\Users\KUPATA\Desktop\It Step\hw10\hw10\hw10\obj\Debug\net8.0\hw10.AssemblyInfo.cs
+C:\Users\KUPATA\Desktop\It Step\hw10\hw10\hw10\obj\Debug\net8.0\hw10.csproj.CoreCompileInputs.cache
+C:\Users\KUPATA\Desktop\It Step\hw10\hw10\hw10\obj\Debug\net8.0\hw10.dll
+C:\Users\KUPATA\Desktop\It Step\hw10\hw10\hw10\obj\Debug\net8.0\refint\hw10.dll
+C:\Users\KUPATA\Desktop\It Step\hw10\hw10\hw10\obj\Debug\net8.0\hw10.pdb
+C:\Users\KUPATA\Desktop\It Step\hw10\hw10\hw10\obj\Debug\net8.0\hw10.genruntimeconfig.cache
+C:\Users\KUPATA\Desktop\It Step\hw10\hw10\hw10\obj\Debug\net8.0\ref\hw10.dll
